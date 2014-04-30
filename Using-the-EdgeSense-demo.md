@@ -1,0 +1,3 @@
+* Navigate to [http://wikitalia.github.io/edgesense/demo/](http://wikitalia.github.io/edgesense/demo/). The page takes about 10 seconds to load.
+* The network represent the online conversation in a community called [Edgeryders](https://edgeryders.eu) in late 2011 and 2012. Nodes represent users; edges represent comments ([learn more](https://github.com/Wikitalia/edgesense/wiki/Representing-relationships-in-online-conversations) about network representation in EdgeSense). User 
+Colours indicate subcommuties 

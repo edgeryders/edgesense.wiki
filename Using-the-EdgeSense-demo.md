@@ -1,6 +1,8 @@
-* Navigate to [http://wikitalia.github.io/edgesense/demo/](http://wikitalia.github.io/edgesense/demo/). The page takes about 10 seconds to load.
+Navigate to [http://wikitalia.github.io/edgesense/demo/](http://wikitalia.github.io/edgesense/demo/). The page takes about 10 seconds to load.
 
-### Interpreting the network
+## Understanding online conversations with Edgesense #
+
+### Interpreting the network #
 * The network represent the online conversation in an online community called [Edgeryders](https://edgeryders.eu) in late 2011 and 2012. Nodes represent users; edges represent comments ([learn more](Representing-relationships-in-online-conversations) about network representation in EdgeSense).
 * If two nodes have the same color, they are part of the same subcommunity. By this term we mean a set of nodes that are more tightly connected to each other than they are to the rest of the network. Edges take the colour of their source node. Subcommunities are computed by applying the [Louvain algorithm](https://sites.google.com/site/findcommunities/) to the network. Nodes representing community administrators are coloured in grey, but the edges departing from them maintain the color of the subcommunities that administrators are assigned to.
 

@@ -11,6 +11,16 @@ At the top right of the page EdgeSense displays network statistics.
 * **Average degree**. The average over the sum total of all relationships (generated both from incoming and outgoing comments) across all nodes. You can interpret it as the number of interactions that the average user has had in the community in the period considered. The higher this number, the more lively the community feels to the average user.
 * **Modularity**. It measures the distance between the network and a random network with the same degree distribution, on a 0-1 scale. A value close to 0 means that there are no clearly defined subcommunities (or conversation groups) in the network. High values modularity (say over 0.3) might indicate the emergence of specialization, or "ganging up". Moderators often have the effect of lowering modularity, as they talk to many people and therefore pull the conversation together.
 
+###Interpreting the timelines 
+Below the network representation, EdgeSense visualizes three timelines. 
+* The first one shows posts per unit of time, divided by authorship (moderators vs. non-moderators: EdgeSense counts as moderators users that have roles other than "active user" in the database).
+* The second one shows the same thing for comments.  
+* The third one shows the share of posts and comments written by non-moderators – that's your share of user generated content. The closer it is to 1, the less the conversation is dependent on moderators.
+
+
 ###Interacting with EdgeSense #
 * Use the slider on top to "travel through time". Metrics are recomputed and referred to the time period you have selected. Nodes and edges appear and disappear according to their creation date. The network layout and the color-coding, however, are *not* recomputed and refer to the network at the end of the period. This allows users to preserve the visual identity of nodes and edges and follow the growth of the network over time. 
-* Tick the "moderators" box to remove community moderators from the network. Use this command to visualize the contribution to the conversation of the team of moderators; all network statistics update according to the selection. EdgeSense counts as moderators users that have roles other than "active user" in the database. 
+* Tick the "moderators" box to remove community moderators from the network. Use this command to visualize the contribution to the conversation of the team of moderators; all network statistics update according to the selection. 
+* Hover over nodes to visualize user information. Our demo is anonymized, so you only see user ID.
+* Click on the Lock icon to enable zoom-and-drag on the network. This allows you to explore in more detail different areas of the network. 
+* Click on the Filter icon to access a pop-up selector where you can filter out subcommunities. This is useful to understand how different subcommunities interact with each other, or to explore the growth over time of subcommunities.

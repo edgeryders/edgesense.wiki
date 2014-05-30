@@ -45,5 +45,32 @@ A3. (Well done!) Your non-moderator community members have contributed X% of pos
 
 Q4. Over the last 5 periods, has the share of comments written by non-moderators increased or decreased?
 
-H4. The three line charts at the bottom of the page
+* It has increased: the conversation has become more sustainable
+* It has decreased: the conversation has become more sustainable
+* It has increased: the conversation has become less sustainable
+* It has decreased: the conversation has become less sustainable
+
+H4. The three line charts at the bottom of the page are divided into 20 datapoints (?). Look at what happened over the rightmost 5. Is the line representing the share of comments going up or down? Click on the ? icon on the chart to learn more about its interpretation.
+
+A4. 
+* (Well done)! The share of comments written by non-moderators has increased. This means that the conversation has become more self-sustaining lately. Good work!
+* or (Well done)! The share of comments written by non-moderators has decreased. This means that the conversation has become less self-sustaining lately. Is it a random fluctuation or a trend? Do you have a plan to fix it? 
+* or The share of comments written by non-moderators has indeed increased. However, if anything this means that the conversation might have become more self-sustaining lately, not less. Good work!
+* or The share of comments written by non-moderators has indeed decreased. However, if anything this means that the conversation might have become less self-sustaining lately, not more. Is it a random fluctuation or a trend? Do you have a plan to fix it? 
+
+Q5. Network modularity is higher when a network can be divided quite naturally into subcommunities of nodes that are more connected to other nodes in the same subcommunity than to nodes in other subcommunities. Does the presence of moderators increase or decrease modularity in your network?
+
+* Moderators increase modularity, because they talk mostly to each other
+* Moderators increase modularity, because they tend to talk with very many different people in the network.
+* Moderators reduce modularity, because they talk mostly to each other
+* Moderators reduce modularity, because they tend to talk with very many different people in the network.
+
+H5. Check/uncheck the "Moderators?" box to show/hide moderators, and look at what happens to the modularity network.
+
+<compare modularity with moderators and without>
+
+A5. 
+* (Well done!) Your moderators do indeed increase modularity. This may indeed signal that they are talking mostly to each other, or to a small group of people in the community
+* or (Well done!) Your moderators do indeed decrease modularity. This may happen because moderators try to engage many or most new users, and so they end up acting as hubs, pulling the whole network together. 
+A5. In your network 
 

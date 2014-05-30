@@ -74,3 +74,6 @@ A5.
 * or (Well done!) Your moderators do indeed decrease modularity. This may happen because moderators try to engage many or most new users, and so they end up acting as hubs, pulling the whole network together. 
 A5. In your network 
 
+Finale:
+
+You have gotten X answers out of 5 right. Congratulations, and thank you for using this tutorial.

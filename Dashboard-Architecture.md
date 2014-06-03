@@ -9,10 +9,10 @@ The process to populate the dashboard is the following:
 2. the build_network script is scheduled to be run at regular intervals, the paths or URLs to the json files are passed to the script
 3. the configuration.json file is created with the analytics tracking id, and the dashboard name to use.
 4. when a user opens the dashboard page the javascript code in the page populates the visualization:
-4.1 the configuration.json file is read from the server and used to set the dashboard title and activate the analytics tracking
-4.2 the help.json file is read from the server and used to populate the dashboard contextual help
-4.3 the latest.json file is read from the server and with the information provided there the processed data is read
-4.4 the json containing the processed data is used to setup the dates range to be shown and the latest metrics are shown
+ 1. the configuration.json file is read from the server and used to set the dashboard title and activate the analytics tracking
+ 2. the help.json file is read from the server and used to populate the dashboard contextual help
+ 3. the latest.json file is read from the server and with the information provided there the processed data is read
+ 4. the json containing the processed data is used to setup the dates range to be shown and the latest metrics are shown
 4.5 the json containing the processed data is used to populate the network graph
 4.6 all the dashboard controls (filters, time slider, ...) are activated
 

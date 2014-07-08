@@ -23,4 +23,6 @@ Below the network representation, EdgeSense visualizes three timelines.
 * Tick the "moderators" box to remove community moderators from the network. Use this command to visualize the contribution to the conversation of the team of moderators; all network statistics update according to the selection. 
 * Hover over nodes to visualize user information. Our demo is anonymized, so you only see user ID.
 * Click on the Lock icon to enable zoom-and-drag on the network. This allows you to explore in more detail different areas of the network. 
+* With the Lock icon on open, click on a node to display information about it. Information includes the user's name (clickable to access that user's profile page), in- and out-degree and betweenness centrality. 
+* With the Lock icon on open, double-click on a node to display her ego network, i.e. her neighbours and the edges connecting them to each other.
 * Click on the Filter icon to access a pop-up selector where you can filter out subcommunities. This is useful to understand how different subcommunities interact with each other, or to explore the growth over time of subcommunities.

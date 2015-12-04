@@ -1,7 +1,9 @@
-The current incarnation of the edgesense SNA tool is made up of two components:
+![The Edgesense architecture](https://github.com/Wikitalia/edgesense/blob/master/documentation/images/Edgesense_explained.jpeg)
+The current incarnation of the edgesense SNA tool is made up of three components:
 
-- a python script used to build the network from the source json files and to compute all the metrics. This script is contained in the python directory (it is build_network.py)
-- a single-page HTML5/javascript application that reads the json produced by the python script and builds a dashboard with the visualization of the network and the metrics
+* website APIs to query the database and return source json files. In Drupal these are provided by the Views and Views JSON modules.
+* a python script used to build the network from the source json files and to compute all the metrics. This script is contained in the python directory (it is build_network.py). It uses the networkX library for handling graphs.
+* a single-page HTML5/javascript application that reads the json produced by the python script and builds a dashboard with the visualization of the network and the metrics. It uses the sigma.js and D3 library for graph and non-graph data visualizations respectively.
 
 N.B. both the python script and the dashboard should be on the same machine, but they can be on a different host from the one where the community is hosted provided that the community host has made the JSON files available for download (they can be password protected, and should be accessible only over https.)
 

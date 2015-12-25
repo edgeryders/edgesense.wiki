@@ -4,6 +4,7 @@ What follows is an example run of an online community manager using Edgesense. H
 Zero comments people are bad for your community. Someone has made an investment of time and trust creating content, but no one is talking to them. The social contract has been breached.
 
 **In a healthy community all active participants are parts of the same conversation**. In network terms, this means that the conversation graph has one and only one **connected component**: you can reach any user from any other user following interactions (Alice talks to Bob, who has left a comment to Charlie, who used to be in conversation with Dylan...). With Edgesense you can visually check that this is the case. An online community's interaction network has one and only one connected components if, and only if:
+
 1. You see only one big graph, with no "islands". 
 1. There are no isolated nodes (black) below the graph.
 
@@ -20,6 +21,7 @@ When a user who has never been active before writes her first post, she will sho
 [insert screenshot]
 
 To identify new singletons:
+
 1. click on the lock icon in the graph visualization toolbar. This enables interaction via mouse with the visualization.
 1. click on the time slider above the graph and drag it to the left. As you move left, the date changes. Release the mouse button when you are at a date you consider appropriate. If you use Edgesense often, one period will be enough. 
 1. move the time slider back all the way to the right. If any new black dots appear, it means some new user has become active and written one or more posts in the period. No one has left them comments, nor have they left comments to anyone else. They are completely isolated in the conversation. 

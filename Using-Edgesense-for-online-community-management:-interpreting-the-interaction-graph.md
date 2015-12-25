@@ -1,5 +1,3 @@
-## Interpreting the interaction graph
-
 When you first load the Edgesense dashboard, you are presented with a visualization of all the interactions that ever took place in your community. Its interpretation depends on the age of the community.
 
 By "interpretation" we mean assigning a meaning to network edges. When users first interact on an online community, their relationship changes. Consider the case of Alice leaving a comment to Bob. What can we conclude?

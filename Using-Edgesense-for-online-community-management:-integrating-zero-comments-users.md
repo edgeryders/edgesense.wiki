@@ -1,6 +1,3 @@
-What follows is an example run of an online community manager using Edgesense. Her goal is to gain insight on the well-being of the community and take action on possible issues. 
-
-## Zero comments people
 Zero comments people are bad for your community. Someone has made an investment of time and trust creating content, but no one is talking to them. The social contract has been breached.
 
 **In a healthy community all active participants are parts of the same conversation**. In network terms, this means that the conversation graph has one and only one **connected component**: you can reach any user from any other user following interactions (Alice talks to Bob, who has left a comment to Charlie, who used to be in conversation with Dylan...). With Edgesense you can visually check that this is the case. An online community's interaction network has one and only one connected components if, and only if:
